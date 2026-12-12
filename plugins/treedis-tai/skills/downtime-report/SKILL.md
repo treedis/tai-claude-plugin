@@ -18,6 +18,7 @@ use the last 24 hours and say so.
 | Part of the report           | Call                                                                                                                                                                           |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | Site overview                | `dashboard_get`                                                                                                                                                                |
+| Plant and units              | `plant_get` with `view` `plant`: each unit, its assets, open work orders and alerts                                                                                            |
 | Machines that need attention | `asset_health_list` (worst first); `status` `critical` and `warning`                                                                                                           |
 | Down, off or not reporting   | `machine_state_list` (live, partial, silent, off, disconnected, and since when)                                                                                                |
 | Alerts in the period         | `alert_list` with `view` `history` and `severity` `actionable`; it is newest first, so read pages until you pass the start of the period. `view` `active` for what is open now |
@@ -33,7 +34,8 @@ evidence in one call.
 1. **Summary**: three lines at most. How many machines are down or degraded
    now, the biggest problem, and the trend if you can see one.
 2. **Machines**: a table. Machine, state now and since when, open critical
-   alerts, alerts in the period, open work orders.
+   alerts, alerts in the period, open work orders. When `plant_get` returned
+   units, group the rows by unit.
 3. **Top problems**: at most 3. For each: what, since when, the evidence, and
    the action that is open for it (work order number) or "no action yet".
 4. **Maintenance**: work orders by status and priority, the overdue ones.

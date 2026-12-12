@@ -70,7 +70,9 @@ Then:
   repair history). Say how it limits the answer.
 - **Next steps**: offer to create a work request or a work order with this
   diagnosis in it. Read the route body with `api_write_schema` first, and call
-  `api_write` only after the user says yes.
+  `api_write` only after the user says yes. The title is the problem in full,
+  as the user said it (a work request title holds up to 255 characters); put
+  the ranked causes and the evidence in the description.
 
 ## Rules
 

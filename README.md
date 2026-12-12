@@ -46,12 +46,15 @@ TAI Chat users get breakdown diagnosis inside TAI itself (`get_record` mode
 - `plugins/treedis-tai/skills/<name>/SKILL.md`: the skills. They name MCP tools only by name.
 - `mcp-tools.json`: the tool names of the MCP server (`backend/apps/mcp` in
   `treedis/cw`). `scripts/check.mjs` fails when a skill names a tool that is
-  not in it. CI runs it on every pull request.
+  not in it. CI runs it on every pull request. `node scripts/sync-tools.mjs
+  <cw branch on prod>` copies it from `backend/apps/mcp/tools.snapshot.json`
+  in `treedis/cw` (needs `gh` with access to that repo).
 
 ## Rules for changes
 
-- When MCP tools change in `cw`, update `mcp-tools.json` and the skills in the
-  same week. A renamed tool breaks a skill silently in the customer's Claude.
+- When a `cw` release with MCP tool changes reaches prod, run
+  `scripts/sync-tools.mjs` with that release branch and update the skills in
+  the same week. A renamed tool breaks a skill silently in the customer's Claude.
 - A skill never writes without a yes from the user. Writes go through
   `api_write` after `api_write_schema`.
 - Keep each skill short: the tool descriptions already say what each tool
