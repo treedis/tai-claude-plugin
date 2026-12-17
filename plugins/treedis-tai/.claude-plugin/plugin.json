@@ -1,8 +1,8 @@
 {
   "name": "treedis-tai",
-  "displayName": "TAI",
-  "version": "0.1.3",
-  "description": "Treedis TAI for Claude: diagnose a breakdown, report on a failed inspection, report on downtime and check the setup, from your Treedis Connected Workers assets, sensor readings, alerts, work orders, manuals and safety records.",
+  "displayName": "TAI Vision",
+  "version": "0.1.4",
+  "description": "TAI Vision by Treedis for Claude: diagnose a breakdown, report on a failed inspection, report on downtime and check the setup, from your Treedis Connected Workers assets, sensor readings, alerts, work orders, manuals and safety records.",
   "author": {
     "name": "Treedis",
     "url": "https://treedis.com"

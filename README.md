@@ -1,8 +1,8 @@
-<p align="center"><img src="plugins/treedis-tai/.claude-plugin/icon.png" alt="TAI" width="120"></p>
+<p align="center"><img src="plugins/treedis-tai/.claude-plugin/icon.png" alt="TAI Vision" width="120"></p>
 
 # tai-claude-plugin
 
-Treedis TAI for Claude: a Claude plugin for **customers** who use Claude (the
+TAI Vision by Treedis for Claude: a Claude plugin for **customers** who use Claude (the
 Claude app, Cowork or Claude Code) with the Treedis MCP server. It bundles the
 Treedis connector and four skills. It works next to other plugins, for example
 Anthropic's "Claude for Manufacturing".

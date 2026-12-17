@@ -1,6 +1,6 @@
-<p align="center"><img src=".claude-plugin/icon.png" alt="TAI" width="120"></p>
+<p align="center"><img src=".claude-plugin/icon.png" alt="TAI Vision" width="120"></p>
 
-# TAI for Claude
+# TAI Vision for Claude
 
 The Treedis Connected Workers connector and four skills for maintenance, quality and plant reports.
 

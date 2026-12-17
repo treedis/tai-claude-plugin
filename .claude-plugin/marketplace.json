@@ -1,6 +1,6 @@
 {
   "name": "treedis",
-  "description": "Treedis plugins for Claude: TAI skills and the Treedis Connected Workers MCP connector.",
+  "description": "Treedis plugins for Claude: TAI Vision skills and the Treedis Connected Workers MCP connector.",
   "owner": {
     "name": "Treedis",
     "url": "https://treedis.com"
@@ -9,7 +9,7 @@
     {
       "name": "treedis-tai",
       "source": "./plugins/treedis-tai",
-      "description": "Treedis TAI skills and the Treedis MCP connector for maintenance, quality and plant reports."
+      "description": "TAI Vision skills and the Treedis MCP connector for maintenance, quality and plant reports."
     }
   ]
 }
