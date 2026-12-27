@@ -56,7 +56,7 @@ TAI Chat users get breakdown diagnosis inside TAI itself (`get_record` mode
   `scripts/sync-tools.mjs` with that release branch and update the skills in
   the same week. A renamed tool breaks a skill silently in the customer's Claude.
 - A skill never writes without a yes from the user. Writes go through
-  `api_write` after `api_write_schema`.
+  a `*_create` tool, or `api_write` after `api_write_schema`.
 - Keep each skill short: the tool descriptions already say what each tool
   returns. A skill says the order, the output and the rules.
 - Raise `version` in `plugin.json` when a skill changes, or users keep the old

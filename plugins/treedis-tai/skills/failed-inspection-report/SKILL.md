@@ -51,9 +51,8 @@ Use these sections:
 
 ## 4. Record it, only after a yes
 
-Offer to save the report as a CAPA in Treedis. Read the route body with
-`api_write_schema` (the create CAPA route) first. Call `api_write` only after
-the user agrees to the text. Then give the CAPA id from the answer.
+Offer to save the report as a CAPA in Treedis. Call `safety_capa_create` only
+after the user agrees to the text. Then give the CAPA id from the answer.
 
 ## Rules
 
