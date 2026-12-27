@@ -28,9 +28,11 @@ Treedis account of the Workspace. Stop there.
 | Plant coverage         | `plant_get` with `view` `plant`; for a unit with gaps, `view` `unit_assets` with its `unit` key, the same `group_by` and `missing` `sensors`, `drawing` or `procedure` | all skills                                      |
 | Sensor roles           | `sensor_role_suggest` with `changes_only` true                                                                                                                         | diagnose-breakdown (live value against target)  |
 
-`sensor_role_suggest` only proposes. Show its rows; store the ones the user
-approves with `api_write` (route `sensors/display/batch`, read it with
-`api_write_schema` first), and only after the user says yes.
+`sensor_role_suggest` only proposes. Show its rows. When `api_write` is
+listed, store the ones the user approves with it (route
+`sensors/display/batch`, read it with `api_write_schema` first), and only
+after the user says yes. When it is not listed, say that a Workspace admin
+sets the roles in Treedis.
 
 A tool that is not listed means the Workspace policy does not open its
 section. Say which section is closed; a Workspace admin can open it.
